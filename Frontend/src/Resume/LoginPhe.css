@@ -1,0 +1,14 @@
+
+
+.bg-img{
+    background:  linear-gradient(to right, rgba(0, 0, 0, 0.45),rgba(0, 0, 0, 0.317)),url("../backImg.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    
+}
+@media screen and (max-width:768px) {
+    .bg-right-img{
+display: none;
+    }
+    
+}
